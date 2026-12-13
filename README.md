@@ -65,7 +65,7 @@ npm run preview
 
 ## Repository and deployment
 
-- GitHub: `https://github.com/irenepeidev-wq/finova-auth`
-- Live demo: add the Vercel URL after deployment.
+- GitHub: https://github.com/irenepeidev-wq/finova-auth
+- Live demo: https://finova-auth.vercel.app/ (preview mode until Firebase environment variables are configured)
 
-The live preview works without Firebase credentials. To enable real accounts and cross-device settings, complete Firebase setup and redeploy with the project environment values.
+The public demo uses browser storage. Configure Firebase Authentication, Firestore, and the Vercel environment variables described above to enable real accounts and cross-device preference sync.
